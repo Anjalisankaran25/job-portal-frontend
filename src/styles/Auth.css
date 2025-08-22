@@ -1,0 +1,92 @@
+/* Background for auth pages */
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1f1f2e, #3a3a5c);
+}
+
+/* Card styling */
+.auth-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Input fields */
+.auth-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Primary button */
+.btn-primary {
+  background: #4f5dfc;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #6573ff;
+}
+
+/* Role tabs */
+.role-tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+}
+
+.role-tabs button {
+  background: transparent;
+  border: 2px solid transparent;
+  padding: 8px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.role-tabs button.active {
+  border-color: #4f5dfc;
+  color: #4f5dfc;
+  background: #eef0ff;
+}
+
+.role-tabs button:hover {
+  background: #f5f5f5;
+}
+
+/* Switch link */
+.auth-switch {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.auth-switch a {
+  color: #4f5dfc;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,138 @@
+/* Full-screen animated background */
+.register-page {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    background-size: 300% 300%;
+    animation: gradientAnimation 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* Background animation */
+  @keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* Decorative floating light circles */
+  .register-page::before,
+  .register-page::after {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 50%;
+    filter: blur(100px);
+    animation: floaty 10s ease-in-out infinite alternate;
+  }
+  
+  .register-page::before {
+    top: -100px;
+    left: -100px;
+  }
+  
+  .register-page::after {
+    bottom: -150px;
+    right: -150px;
+  }
+  
+  @keyframes floaty {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(50px, 50px); }
+  }
+  
+  /* Glassmorphism container */
+  .register-container {
+    position: relative;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    padding: 50px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 50px rgba(0,0,0,0.5);
+    max-width: 400px;
+    width: 90%;
+    text-align: center;
+    animation: fadeIn 1.2s ease;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Form layout */
+  .register-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  /* Inputs */
+  .register-container input {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s ease;
+  }
+  
+  .register-container input:focus {
+    background: rgba(255,255,255,0.25);
+    box-shadow: 0 0 10px rgba(79,93,252,0.8);
+  }
+  
+  /* Placeholder */
+  .register-container input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+  }
+  
+  /* Button */
+  .register-container button {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #4f5dfc, #6573ff, #4f5dfc);
+    background-size: 300% 300%;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    animation: gradientMove 5s ease infinite;
+  }
+  
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  .register-container button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(79,93,252,0.7);
+  }
+  
+  /* Message text */
+  .register-container p {
+    color: #fff;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  
+  /* Page content wrapper */
+  .page-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px);
+    padding: 20px;
+  }
+  
